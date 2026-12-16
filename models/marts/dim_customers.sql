@@ -30,6 +30,7 @@ ltv as (
         customer_id,
         SUM(amount) lifetime_value
     from {{ ref('fct_orders') }}
+    where payment_status='success'
     group by 1
 ),
 
