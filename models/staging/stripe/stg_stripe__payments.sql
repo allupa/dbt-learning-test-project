@@ -13,7 +13,7 @@ renamed as (
         orderid as order_id,
         paymentmethod as payment_method,
         status as payment_status,
-        COALESCE(amount, 0) as amount,
+        COALESCE(amount, 0) / 100 as amount,
         created,
         _batched_at
 
