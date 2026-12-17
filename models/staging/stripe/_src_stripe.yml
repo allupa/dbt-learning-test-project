@@ -1,0 +1,6 @@
+sources:
+  - name: stripe
+    database: stripe
+    schema: dbt-tutorial
+    tables:
+      - name: payments
